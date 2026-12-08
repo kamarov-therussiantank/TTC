@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/achievements/67Unlocked.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/achievements/67Unlocked-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  }
+]

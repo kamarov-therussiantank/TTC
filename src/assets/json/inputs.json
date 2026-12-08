@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/arrowKeys.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/arrowKeys-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/arrowKeysActive.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/arrowKeysActive-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/arrowKeysDown.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/arrowKeysDown-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/arrowKeysSelected.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/arrowKeysSelected-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/WASDKeys.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/WASDKeys-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/WASDKeysActive.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/WASDKeysActive-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/WASDKeysDown.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/WASDKeysDown-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/WASDKeysSelected.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/WASDKeysSelected-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/mouse.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/mouse-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/mouseActive.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/mouseActive-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/mouseDown.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/mouseDown-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/inputs/mouseSelected.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/inputs/mouseSelected-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  }
+]

@@ -1,0 +1,834 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour13Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour13Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour13.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour13-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour14Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour14Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour14.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour14-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour42Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour42Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour42.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour42-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour43Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour43Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour43.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour43-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour45Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour45Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour45.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour45-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour50Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour50Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour50.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour50-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour60Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour60Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour60.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour60-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour61Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour61Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour61.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour61-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour106Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour106Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour106.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour106-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour107Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour107Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour107.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour107-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour108Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour108Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour108.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour108-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour109Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour109Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour109.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour109-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour110Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour110Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour110.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour110-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour120Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour120Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour120.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour120-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour150Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour150Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour150.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour150-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour151Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour151Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour151.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour151-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour152Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour152Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour152.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour152-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour153Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour153Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour153.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour153-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour160Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour160Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour160.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour160-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour161Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour161Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour161.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour161-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour162Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour162Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour162.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour162-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour163Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour163Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour163.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour163-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour164Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour164Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour164.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour164-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour165Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour165Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour165.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour165-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour166Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour166Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour166.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour166-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/colours/colour167Icon.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/colours/colour167Icon-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/tankIcon/colours/colour167.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/tankIcon/colours/colour167-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  }
+]

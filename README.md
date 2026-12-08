@@ -4,18 +4,11 @@
 
 ---
 
-<div align="center">
-  Supported by:
-  
-![Chrome Web Store](https://img.shields.io/badge/Chrome-21262d.svg?&style=flat-square&logo=google-chrome&logoColor=c9d1d9)
-
-</div>
-
 TTC aka TankTrouble Classic is an extension which seeks to reconstruct the visual aesthetic of [TankTrouble Classic](https://classic.tanktrouble.com) in the modern world of TankTrouble. 
 
 ## What does TTC extension bring?
 
-TTC extension is the based on the [Classic TankTrouble](https://classic.tanktrouble.com/), very first version of this beautiful game called [TankTrouble](https://tanktrouble.com/). TTC replaces current visuals with the old classic looking ones completely! and not only that, TTC adds new features as well! 
+TTC extension is the based on the [Classic TankTrouble](https://classic.tanktrouble.com/), very first version of this beautiful game called [TankTrouble](https://tanktrouble.com/). TTC replaces current visuals with the old classic/retro looking ones completely! 
 
 ## Installation
 
@@ -33,5 +26,5 @@ To install TTC, do:
 
 and thats it, you have successfully installed and loaded TTC.
 
-Still having problems with installation? Try the full [documentation guide](https://docs.google.com/document/d/1pUINNUEy3JgdezBD5TGeQRtzISMsBwzWc9YA0c4oE_E/edit?tab=t.0)
+Still having problems with installation? Try the full [guide](https://docs.google.com/document/d/1pUINNUEy3JgdezBD5TGeQRtzISMsBwzWc9YA0c4oE_E/edit?tab=t.0)
 

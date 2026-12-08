@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/chat/chat.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/chat/chat-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/chat/chatDisabled.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/chat/chatDisabled-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/chat/newMessageMarker.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/chat/newMessageMarker-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/chat/resizeHandleBottomRight.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/chat/resizeHandleBottomRight-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  }
+]

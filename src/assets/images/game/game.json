@@ -3,2255 +3,2297 @@
     {
       "filename": "base",
       "frame": {
-        "x": 600,
-        "y": 668,
-        "w": 32,
-        "h": 42
+        "x": 136,
+        "y": 238,
+        "w": 64,
+        "h": 84
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 42
+        "w": 64,
+        "h": 84
       },
       "sourceSize": {
-        "w": 32,
-        "h": 42
+        "w": 64,
+        "h": 84
       }
     },
     {
       "filename": "border1-0",
       "frame": {
-        "x": 156,
-        "y": 6,
-        "w": 124,
-        "h": 17
+        "x": 1660,
+        "y": 0,
+        "w": 248,
+        "h": 34
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 124,
-        "h": 17
+        "w": 248,
+        "h": 34
       },
       "sourceSize": {
-        "w": 124,
-        "h": 17
+        "w": 248,
+        "h": 34
       }
     },
     {
       "filename": "border1-1",
       "frame": {
-        "x": 156,
-        "y": 35,
-        "w": 124,
-        "h": 19
+        "x": 0,
+        "y": 36,
+        "w": 248,
+        "h": 38
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 124,
-        "h": 19
+        "w": 248,
+        "h": 38
       },
       "sourceSize": {
-        "w": 124,
-        "h": 19
+        "w": 248,
+        "h": 38
       }
     },
     {
       "filename": "border1-2",
       "frame": {
-        "x": 156,
-        "y": 66,
-        "w": 124,
-        "h": 40
+        "x": 794,
+        "y": 156,
+        "w": 248,
+        "h": 80
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 124,
-        "h": 40
+        "w": 248,
+        "h": 80
       },
       "sourceSize": {
-        "w": 124,
-        "h": 40
+        "w": 248,
+        "h": 80
       }
     },
     {
       "filename": "border1-3",
       "frame": {
-        "x": 6,
-        "y": 282,
-        "w": 124,
-        "h": 45
+        "x": 676,
+        "y": 238,
+        "w": 248,
+        "h": 90
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 124,
-        "h": 45
+        "w": 248,
+        "h": 90
       },
       "sourceSize": {
-        "w": 124,
-        "h": 45
+        "w": 248,
+        "h": 90
       }
     },
     {
       "filename": "border2-0",
       "frame": {
-        "x": 642,
-        "y": 306,
-        "w": 74,
-        "h": 30
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 2
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 2,
-        "h": 1
+        "w": 4,
+        "h": 2
       },
       "sourceSize": {
-        "w": 2,
-        "h": 1
+        "w": 4,
+        "h": 2
       }
     },
     {
       "filename": "border2-1",
       "frame": {
-        "x": 142,
-        "y": 282,
-        "w": 92,
-        "h": 25
+        "x": 1496,
+        "y": 36,
+        "w": 184,
+        "h": 50
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 92,
-        "h": 25
+        "w": 184,
+        "h": 50
       },
       "sourceSize": {
-        "w": 92,
-        "h": 25
+        "w": 184,
+        "h": 50
       }
     },
     {
       "filename": "border2-2",
       "frame": {
-        "x": 230,
-        "y": 650,
-        "w": 94,
-        "h": 21
+        "x": 948,
+        "y": 36,
+        "w": 188,
+        "h": 42
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 94,
-        "h": 21
+        "w": 188,
+        "h": 42
       },
       "sourceSize": {
-        "w": 94,
-        "h": 21
+        "w": 188,
+        "h": 42
       }
     },
     {
       "filename": "border2-3",
       "frame": {
-        "x": 286,
-        "y": 270,
-        "w": 106,
-        "h": 29
+        "x": 0,
+        "y": 92,
+        "w": 212,
+        "h": 58
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 106,
-        "h": 29
+        "w": 212,
+        "h": 58
       },
       "sourceSize": {
-        "w": 106,
-        "h": 29
+        "w": 212,
+        "h": 58
       }
     },
     {
       "filename": "border2-4",
       "frame": {
-        "x": 454,
-        "y": 566,
-        "w": 90,
-        "h": 31
+        "x": 780,
+        "y": 92,
+        "w": 180,
+        "h": 62
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 90,
-        "h": 31
+        "w": 180,
+        "h": 62
       },
       "sourceSize": {
-        "w": 90,
-        "h": 31
+        "w": 180,
+        "h": 62
       }
     },
     {
       "filename": "border2-5",
       "frame": {
-        "x": 642,
-        "y": 306,
-        "w": 74,
-        "h": 30
+        "x": 212,
+        "y": 92,
+        "w": 148,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 74,
-        "h": 30
+        "w": 148,
+        "h": 60
       },
       "sourceSize": {
-        "w": 74,
-        "h": 30
+        "w": 148,
+        "h": 60
       }
     },
     {
       "filename": "bullet",
       "frame": {
-        "x": 776,
-        "y": 668,
-        "w": 10,
-        "h": 10
+        "x": 346,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "chat",
       "frame": {
-        "x": 600,
-        "y": 722,
-        "w": 25,
-        "h": 25
+        "x": 1680,
+        "y": 36,
+        "w": 50,
+        "h": 50
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 25,
-        "h": 25
+        "w": 50,
+        "h": 50
       },
       "sourceSize": {
-        "w": 25,
-        "h": 25
+        "w": 50,
+        "h": 50
       }
     },
     {
       "filename": "countdown0",
       "frame": {
-        "x": 292,
-        "y": 6,
-        "w": 120,
-        "h": 120
+        "x": 1436,
+        "y": 1006,
+        "w": 240,
+        "h": 240
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       },
       "sourceSize": {
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       }
     },
     {
       "filename": "countdown1",
       "frame": {
-        "x": 424,
-        "y": 6,
-        "w": 100,
-        "h": 100
+        "x": 440,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "countdown2",
       "frame": {
-        "x": 424,
-        "y": 118,
-        "w": 100,
-        "h": 100
+        "x": 640,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "countdown3",
       "frame": {
-        "x": 418,
-        "y": 230,
-        "w": 100,
-        "h": 100
+        "x": 840,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "crate0-0",
       "frame": {
-        "x": 754,
-        "y": 6,
-        "w": 32,
-        "h": 32
+        "x": 960,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-1",
       "frame": {
-        "x": 754,
-        "y": 50,
-        "w": 32,
-        "h": 32
+        "x": 1024,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-2",
       "frame": {
-        "x": 754,
-        "y": 94,
-        "w": 32,
-        "h": 32
+        "x": 1088,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-3",
       "frame": {
-        "x": 754,
-        "y": 138,
-        "w": 32,
-        "h": 32
+        "x": 1152,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-4",
       "frame": {
-        "x": 754,
-        "y": 182,
-        "w": 32,
-        "h": 32
+        "x": 1216,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-5",
       "frame": {
-        "x": 754,
-        "y": 226,
-        "w": 32,
-        "h": 32
+        "x": 1280,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate0-6",
       "frame": {
-        "x": 754,
-        "y": 270,
-        "w": 32,
-        "h": 32
+        "x": 1344,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
+      }
+    },
+    {
+      "filename": "crate0-7",
+      "frame": {
+        "x": 1408,
+        "y": 92,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-0",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1472,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-1",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1536,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-2",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1600,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-3",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1664,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-4",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1728,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-5",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1792,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate1-6",
       "frame": {
-        "x": 754,
-        "y": 314,
-        "w": 32,
-        "h": 32
+        "x": 1856,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
+      }
+    },
+    {
+      "filename": "crate1-7",
+      "frame": {
+        "x": 1920,
+        "y": 92,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-0",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 1984,
+        "y": 92,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-1",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 0,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-2",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 64,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-3",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 128,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-4",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 192,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-5",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 256,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "crate2-6",
       "frame": {
-        "x": 754,
-        "y": 358,
-        "w": 32,
-        "h": 32
+        "x": 320,
+        "y": 156,
+        "w": 64,
+        "h": 64
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
       },
       "sourceSize": {
-        "w": 32,
-        "h": 32
+        "w": 64,
+        "h": 64
+      }
+    },
+    {
+      "filename": "crate2-7",
+      "frame": {
+        "x": 384,
+        "y": 156,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
       }
     },
     {
       "filename": "diamond",
       "frame": {
-        "x": 612,
-        "y": 551,
-        "w": 24,
-        "h": 40
+        "x": 1042,
+        "y": 156,
+        "w": 48,
+        "h": 80
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 24,
-        "h": 40
+        "w": 48,
+        "h": 80
       },
       "sourceSize": {
-        "w": 24,
-        "h": 40
+        "w": 48,
+        "h": 80
       }
     },
     {
       "filename": "diamondGlow",
       "frame": {
-        "x": 538,
-        "y": 677,
-        "w": 60,
-        "h": 60
+        "x": 1532,
+        "y": 238,
+        "w": 120,
+        "h": 120
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 60,
-        "h": 60
+        "w": 120,
+        "h": 120
       },
       "sourceSize": {
-        "w": 60,
-        "h": 60
+        "w": 120,
+        "h": 120
       }
     },
     {
       "filename": "diamondRays",
       "frame": {
-        "x": 526,
-        "y": 609,
-        "w": 60,
-        "h": 60
+        "x": 1652,
+        "y": 238,
+        "w": 120,
+        "h": 120
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 60,
-        "h": 60
+        "w": 120,
+        "h": 120
       },
       "sourceSize": {
-        "w": 60,
-        "h": 60
-      }
-    },
-    {
-      "filename": "dominatorTrophy",
-      "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
-      },
-      "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 120,
+        "h": 120
       }
     },
     {
       "filename": "doubleBarrel",
       "frame": {
-        "x": 776,
-        "y": 668,
-        "w": 10,
-        "h": 10
+        "x": 366,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "dust0",
       "frame": {
-        "x": 644,
-        "y": 668,
-        "w": 40,
-        "h": 40
+        "x": 1090,
+        "y": 156,
+        "w": 80,
+        "h": 80
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 40,
-        "h": 40
+        "w": 80,
+        "h": 80
       },
       "sourceSize": {
-        "w": 40,
-        "h": 40
+        "w": 80,
+        "h": 80
       }
     },
     {
       "filename": "dust1",
       "frame": {
-        "x": 644,
-        "y": 668,
-        "w": 40,
-        "h": 40
+        "x": 652,
+        "y": 156,
+        "w": 70,
+        "h": 70
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 40,
-        "h": 40
+        "w": 70,
+        "h": 70
       },
       "sourceSize": {
-        "w": 40,
-        "h": 40
+        "w": 70,
+        "h": 70
       }
     },
     {
       "filename": "dust2",
       "frame": {
-        "x": 644,
-        "y": 668,
-        "w": 40,
-        "h": 40
+        "x": 360,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 40,
-        "h": 40
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 40,
-        "h": 40
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "explosion0",
       "frame": {
-        "x": 328,
-        "y": 683,
-        "w": 50,
-        "h": 50
+        "x": 1160,
+        "y": 238,
+        "w": 100,
+        "h": 100
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 50,
-        "h": 50
+        "w": 100,
+        "h": 100
       },
       "sourceSize": {
-        "w": 50,
-        "h": 50
+        "w": 100,
+        "h": 100
       }
     },
     {
       "filename": "explosion1",
       "frame": {
-        "x": 328,
-        "y": 683,
-        "w": 50,
-        "h": 50
+        "x": 1170,
+        "y": 156,
+        "w": 80,
+        "h": 80
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 60,
-        "h": 60
+        "w": 80,
+        "h": 80
       },
       "sourceSize": {
-        "w": 60,
-        "h": 60
+        "w": 80,
+        "h": 80
       }
     },
     {
       "filename": "explosion2",
       "frame": {
-        "x": 328,
-        "y": 683,
-        "w": 50,
-        "h": 50
+        "x": 420,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 55,
-        "h": 55
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 55,
-        "h": 55
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "feather0",
       "frame": {
-        "x": 977,
-        "y": 217,
-        "w": 30,
-        "h": 30
+        "x": 480,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "feather1",
       "frame": {
-        "x": 977,
-        "y": 249,
-        "w": 30,
-        "h": 30
+        "x": 540,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "feather2",
       "frame": {
-        "x": 241,
-        "y": 195,
-        "w": 30,
-        "h": 30
+        "x": 600,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "feather3",
       "frame": {
-        "x": 241,
-        "y": 227,
-        "w": 30,
-        "h": 30
+        "x": 660,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 30,
-        "h": 30
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "floor0-0",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1040,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor0-1",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1240,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
-      }
-    },
-    {
-      "filename": "storm0",
-      "frame": {
-        "x": 6,
-        "y": 142,
-        "w": 128,
-        "h": 128
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 128,
-        "h": 128
-      },
-      "sourceSize": {
-        "w": 128,
-        "h": 128
-      }
-    },
-    {
-      "filename": "storm1",
-      "frame": {
-        "x": 146,
-        "y": 142,
-        "w": 128,
-        "h": 128
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 128,
-        "h": 128
-      },
-      "sourceSize": {
-        "w": 128,
-        "h": 128
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-0",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1440,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-1",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1640,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-2",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1840,
+        "y": 406,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-3",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 0,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-4",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 200,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor1-5",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 400,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-0",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 600,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-1",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 800,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-2",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1000,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-3",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1200,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-4",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1400,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-5",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1600,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-6",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 1800,
+        "y": 606,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-7",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 0,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-8",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 200,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "floor2-9",
       "frame": {
-        "x": 392,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 400,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
+      }
+    },
+    {
+      "filename": "fragBomb",
+      "frame": {
+        "x": 1908,
+        "y": 0,
+        "w": 36,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 36
+      }
+    },
+    {
+      "filename": "fragBombGlow",
+      "frame": {
+        "x": 1250,
+        "y": 156,
+        "w": 80,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 80
       }
     },
     {
       "filename": "fragment0",
       "frame": {
-        "x": 729,
-        "y": 508,
-        "w": 20,
-        "h": 20
+        "x": 248,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment1",
       "frame": {
-        "x": 761,
-        "y": 508,
-        "w": 20,
-        "h": 20
+        "x": 288,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment2",
       "frame": {
-        "x": 754,
-        "y": 540,
-        "w": 20,
-        "h": 20
+        "x": 328,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment3",
       "frame": {
-        "x": 750,
-        "y": 572,
-        "w": 20,
-        "h": 20
+        "x": 368,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment4",
       "frame": {
-        "x": 754,
-        "y": 604,
-        "w": 20,
-        "h": 20
+        "x": 408,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment5",
       "frame": {
-        "x": 754,
-        "y": 636,
-        "w": 20,
-        "h": 20
+        "x": 448,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment6",
       "frame": {
-        "x": 744,
-        "y": 668,
-        "w": 20,
-        "h": 20
+        "x": 488,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment7",
       "frame": {
-        "x": 6,
-        "y": 759,
-        "w": 20,
-        "h": 20
+        "x": 528,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment8",
       "frame": {
-        "x": 38,
-        "y": 759,
-        "w": 20,
-        "h": 20
+        "x": 568,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "fragment9",
       "frame": {
-        "x": 70,
-        "y": 759,
-        "w": 20,
-        "h": 20
+        "x": 608,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "gatlingGun",
       "frame": {
-        "x": 779,
-        "y": 712,
-        "w": 6,
-        "h": 6
+        "x": 4,
+        "y": 0,
+        "w": 12,
+        "h": 12
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 6,
-        "h": 6
+        "w": 12,
+        "h": 12
       },
       "sourceSize": {
-        "w": 6,
-        "h": 6
+        "w": 12,
+        "h": 12
       }
     },
     {
       "filename": "gold",
       "frame": {
-        "x": 696,
-        "y": 668,
-        "w": 36,
-        "h": 36
+        "x": 722,
+        "y": 156,
+        "w": 72,
+        "h": 72
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 36,
-        "h": 36
+        "w": 72,
+        "h": 72
       },
       "sourceSize": {
-        "w": 36,
-        "h": 36
+        "w": 72,
+        "h": 72
       }
     },
     {
       "filename": "homingMissile",
       "frame": {
-        "x": 751,
-        "y": 472,
-        "w": 22,
-        "h": 24
+        "x": 1136,
+        "y": 36,
+        "w": 32,
+        "h": 44
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 22,
-        "h": 24
+        "w": 32,
+        "h": 44
       },
       "sourceSize": {
-        "w": 22,
-        "h": 24
+        "w": 32,
+        "h": 44
       }
     },
     {
       "filename": "mine",
       "frame": {
-        "x": 739,
-        "y": 716,
-        "w": 28,
-        "h": 28
+        "x": 1790,
+        "y": 36,
+        "w": 56,
+        "h": 56
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 28,
-        "h": 28
+        "w": 56,
+        "h": 56
       },
       "sourceSize": {
-        "w": 28,
-        "h": 28
+        "w": 56,
+        "h": 56
       }
     },
     {
       "filename": "mineGlow01",
       "frame": {
-        "x": 754,
-        "y": 402,
-        "w": 24,
-        "h": 24
+        "x": 1400,
+        "y": 36,
+        "w": 48,
+        "h": 48
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 24,
-        "h": 24
+        "w": 48,
+        "h": 48
       },
       "sourceSize": {
-        "w": 24,
-        "h": 24
+        "w": 48,
+        "h": 48
       }
     },
     {
       "filename": "mineGlow02",
       "frame": {
-        "x": 754,
-        "y": 438,
-        "w": 24,
-        "h": 24
+        "x": 1448,
+        "y": 36,
+        "w": 48,
+        "h": 48
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 24,
-        "h": 24
+        "w": 48,
+        "h": 48
       },
       "sourceSize": {
-        "w": 24,
-        "h": 24
-      }
-    },
-    {
-      "filename": "mineShrapnel",
-      "frame": {
-        "x": 776,
-        "y": 690,
-        "w": 10,
-        "h": 10
-      },
-      "rotated": false,
-      "trimmed": false,
-      "spriteSourceSize": {
-        "x": 0,
-        "y": 0,
-        "w": 10,
-        "h": 10
-      },
-      "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 48,
+        "h": 48
       }
     },
     {
       "filename": "puff0",
       "frame": {
-        "x": 588,
-        "y": 518,
-        "w": 10,
-        "h": 10
+        "x": 386,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "puff1",
       "frame": {
-        "x": 588,
-        "y": 518,
-        "w": 10,
-        "h": 10
+        "x": 406,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "puff2",
       "frame": {
-        "x": 588,
-        "y": 518,
-        "w": 10,
-        "h": 10
+        "x": 426,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 10,
-        "h": 10
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "rubble0",
       "frame": {
-        "x": 142,
-        "y": 319,
-        "w": 8,
-        "h": 8
+        "x": 28,
+        "y": 0,
+        "w": 16,
+        "h": 16
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       },
       "sourceSize": {
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       }
     },
     {
       "filename": "rubble1",
       "frame": {
-        "x": 734,
-        "y": 344,
-        "w": 8,
-        "h": 8
+        "x": 44,
+        "y": 0,
+        "w": 16,
+        "h": 16
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       },
       "sourceSize": {
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       }
     },
     {
       "filename": "rubble2",
       "frame": {
-        "x": 162,
-        "y": 319,
-        "w": 8,
-        "h": 8
+        "x": 60,
+        "y": 0,
+        "w": 16,
+        "h": 16
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       },
       "sourceSize": {
-        "w": 8,
-        "h": 8
+        "w": 16,
+        "h": 16
       }
     },
     {
       "filename": "shield",
       "frame": {
-        "x": 648,
-        "y": 6,
-        "w": 90,
-        "h": 90
+        "x": 0,
+        "y": 406,
+        "w": 180,
+        "h": 180
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 90,
-        "h": 90
+        "w": 180,
+        "h": 180
       },
       "sourceSize": {
-        "w": 90,
-        "h": 90
+        "w": 180,
+        "h": 180
       }
     },
     {
       "filename": "shieldBolt0",
       "frame": {
-        "x": 390,
-        "y": 678,
-        "w": 44,
-        "h": 45
+        "x": 924,
+        "y": 238,
+        "w": 88,
+        "h": 90
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 44,
-        "h": 45
+        "w": 88,
+        "h": 90
       },
       "sourceSize": {
-        "w": 44,
-        "h": 45
+        "w": 88,
+        "h": 90
       }
     },
     {
       "filename": "shieldBolt1",
       "frame": {
-        "x": 446,
-        "y": 681,
-        "w": 40,
-        "h": 45
+        "x": 1012,
+        "y": 238,
+        "w": 80,
+        "h": 90
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 40,
-        "h": 45
+        "w": 80,
+        "h": 90
       },
       "sourceSize": {
-        "w": 40,
-        "h": 45
+        "w": 80,
+        "h": 90
       }
     },
     {
       "filename": "shieldBolt2",
       "frame": {
-        "x": 498,
-        "y": 681,
-        "w": 34,
-        "h": 45
+        "x": 1092,
+        "y": 238,
+        "w": 68,
+        "h": 90
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 45
+        "w": 68,
+        "h": 90
       },
       "sourceSize": {
-        "w": 34,
-        "h": 45
+        "w": 68,
+        "h": 90
       }
     },
     {
       "filename": "shieldSpark",
       "frame": {
-        "x": 729,
-        "y": 476,
-        "w": 9,
-        "h": 9
+        "x": 292,
+        "y": 0,
+        "w": 18,
+        "h": 18
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 9,
-        "h": 9
+        "w": 18,
+        "h": 18
       },
       "sourceSize": {
-        "w": 9,
-        "h": 9
+        "w": 18,
+        "h": 18
       }
     },
     {
       "filename": "shieldSparkBolt0",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 448,
+        "y": 156,
+        "w": 68,
+        "h": 66
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       }
     },
     {
       "filename": "shieldSparkBolt1",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 516,
+        "y": 156,
+        "w": 68,
+        "h": 66
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       }
     },
     {
       "filename": "shieldSparkBolt2",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 584,
+        "y": 156,
+        "w": 68,
+        "h": 66
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 68,
+        "h": 66
       }
     },
     {
       "filename": "shotgun",
       "frame": {
-        "x": 779,
-        "y": 712,
-        "w": 6,
-        "h": 6
+        "x": 16,
+        "y": 0,
+        "w": 12,
+        "h": 12
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 6,
-        "h": 6
+        "w": 12,
+        "h": 12
       },
       "sourceSize": {
-        "w": 6,
-        "h": 6
+        "w": 12,
+        "h": 12
+      }
+    },
+    {
+      "filename": "shrapnel",
+      "frame": {
+        "x": 446,
+        "y": 0,
+        "w": 20,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 20
       }
     },
     {
       "filename": "smoke0",
       "frame": {
-        "x": 102,
-        "y": 759,
-        "w": 20,
-        "h": 20
+        "x": 648,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "smoke1",
       "frame": {
-        "x": 102,
-        "y": 759,
-        "w": 20,
-        "h": 20
+        "x": 1402,
+        "y": 0,
+        "w": 30,
+        "h": 30
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 20,
-        "h": 20
+        "w": 30,
+        "h": 30
       },
       "sourceSize": {
-        "w": 20,
-        "h": 20
+        "w": 30,
+        "h": 30
       }
     },
     {
       "filename": "smoke2",
       "frame": {
-        "x": 102,
-        "y": 759,
+        "x": 466,
+        "y": 0,
         "w": 20,
         "h": 20
       },
@@ -2271,1451 +2313,1513 @@
     {
       "filename": "space1-0",
       "frame": {
-        "x": 6,
-        "y": 471,
-        "w": 100,
-        "h": 100
+        "x": 600,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space1-1",
       "frame": {
-        "x": 118,
-        "y": 471,
-        "w": 100,
-        "h": 100
+        "x": 800,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space1-2",
       "frame": {
-        "x": 230,
-        "y": 457,
-        "w": 100,
-        "h": 100
+        "x": 1000,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-0",
       "frame": {
-        "x": 342,
-        "y": 454,
-        "w": 100,
-        "h": 100
+        "x": 1200,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-1",
       "frame": {
-        "x": 536,
-        "y": 6,
-        "w": 100,
-        "h": 100
+        "x": 1400,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-2",
       "frame": {
-        "x": 536,
-        "y": 118,
-        "w": 100,
-        "h": 100
+        "x": 1600,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-3",
       "frame": {
-        "x": 530,
-        "y": 230,
-        "w": 100,
-        "h": 100
+        "x": 1800,
+        "y": 806,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-4",
       "frame": {
-        "x": 454,
-        "y": 454,
-        "w": 100,
-        "h": 100
+        "x": 0,
+        "y": 1006,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "space2-5",
       "frame": {
-        "x": 504,
-        "y": 342,
-        "w": 100,
-        "h": 100
+        "x": 200,
+        "y": 1006,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "sparkle",
       "frame": {
-        "x": 95,
-        "y": 799,
-        "w": 40,
-        "h": 40
+        "x": 1330,
+        "y": 156,
+        "w": 80,
+        "h": 80
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 40,
-        "h": 40
+        "w": 80,
+        "h": 80
       },
       "sourceSize": {
-        "w": 40,
-        "h": 40
+        "w": 80,
+        "h": 80
       }
     },
     {
       "filename": "spawnHole",
       "frame": {
-        "x": 648,
-        "y": 210,
-        "w": 84,
-        "h": 84
+        "x": 1772,
+        "y": 238,
+        "w": 168,
+        "h": 168
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 84,
-        "h": 84
+        "w": 168,
+        "h": 168
       },
       "sourceSize": {
-        "w": 84,
-        "h": 84
+        "w": 168,
+        "h": 168
       }
     },
     {
       "filename": "spawnSpark0",
       "frame": {
-        "x": 0,
+        "x": 310,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       }
     },
     {
       "filename": "spawnSpark1",
       "frame": {
-        "x": 0,
+        "x": 328,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 18,
+        "h": 18
       }
     },
     {
       "filename": "spawnSparkBolt0",
       "frame": {
-        "x": 644,
-        "y": 720,
-        "w": 10,
-        "h": 26
+        "x": 1730,
+        "y": 36,
+        "w": 20,
+        "h": 52
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       },
       "sourceSize": {
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       }
     },
     {
       "filename": "spawnSparkBolt1",
       "frame": {
-        "x": 666,
-        "y": 720,
-        "w": 10,
-        "h": 26
+        "x": 1750,
+        "y": 36,
+        "w": 20,
+        "h": 52
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       },
       "sourceSize": {
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       }
     },
     {
       "filename": "spawnSparkBolt2",
       "frame": {
-        "x": 728,
-        "y": 306,
-        "w": 10,
-        "h": 26
+        "x": 1770,
+        "y": 36,
+        "w": 20,
+        "h": 52
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       },
       "sourceSize": {
-        "w": 10,
-        "h": 26
+        "w": 20,
+        "h": 52
       }
     },
     {
       "filename": "spawnSwirl0",
       "frame": {
-        "x": 286,
-        "y": 138,
-        "w": 120,
-        "h": 120
+        "x": 1676,
+        "y": 1006,
+        "w": 240,
+        "h": 240
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       },
       "sourceSize": {
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       }
     },
     {
       "filename": "spawnSwirl1",
       "frame": {
-        "x": 6,
-        "y": 339,
-        "w": 120,
-        "h": 120
+        "x": 0,
+        "y": 1246,
+        "w": 240,
+        "h": 240
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       },
       "sourceSize": {
-        "w": 120,
-        "h": 120
+        "w": 240,
+        "h": 240
       }
     },
     {
       "filename": "steam0",
       "frame": {
-        "x": 696,
-        "y": 716,
-        "w": 31,
-        "h": 30
+        "x": 720,
+        "y": 92,
+        "w": 60,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 31,
-        "h": 30
+        "w": 60,
+        "h": 60
       },
       "sourceSize": {
-        "w": 31,
-        "h": 30
+        "w": 60,
+        "h": 60
       }
     },
     {
       "filename": "steam1",
       "frame": {
-        "x": 696,
-        "y": 716,
-        "w": 31,
-        "h": 30
+        "x": 688,
+        "y": 36,
+        "w": 40,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 31,
-        "h": 30
+        "w": 40,
+        "h": 40
       },
       "sourceSize": {
-        "w": 31,
-        "h": 30
+        "w": 40,
+        "h": 40
       }
     },
     {
       "filename": "steam2",
       "frame": {
-        "x": 696,
-        "y": 716,
-        "w": 31,
-        "h": 30
+        "x": 486,
+        "y": 0,
+        "w": 20,
+        "h": 20
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 31,
-        "h": 30
+        "w": 20,
+        "h": 20
       },
       "sourceSize": {
-        "w": 31,
-        "h": 30
+        "w": 20,
+        "h": 20
       }
     },
     {
-      "filename": "terminatorTrophy",
+      "filename": "storm0",
       "frame": {
-        "x": 855,
-        "y": 708,
-        "w": 32,
-        "h": 28
+        "x": 516,
+        "y": 1246,
+        "w": 256,
+        "h": 256
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 32,
-        "h": 28
+        "w": 256,
+        "h": 256
       },
       "sourceSize": {
-        "w": 32,
-        "h": 28
+        "w": 256,
+        "h": 256
+      }
+    },
+    {
+      "filename": "storm1",
+      "frame": {
+        "x": 772,
+        "y": 1246,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
       }
     },
     {
       "filename": "tread",
       "frame": {
-        "x": 658,
-        "y": 487,
-        "w": 7,
-        "h": 40
+        "x": 1410,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 6,
-        "h": 40
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 6,
-        "h": 40
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade0",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1420,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade1",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1430,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
-    
     {
       "filename": "treadShade2",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1440,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade3",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1450,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade4",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1460,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade5",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1470,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade6",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1480,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade7",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1490,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade8",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1500,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade9",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1510,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade10",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1520,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "treadShade11",
       "frame": {
-        "x": 0,
-        "y": 0,
-        "w": 0,
-        "h": 0
+        "x": 1530,
+        "y": 156,
+        "w": 10,
+        "h": 81
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       },
       "sourceSize": {
-        "w": 0,
-        "h": 0
+        "w": 10,
+        "h": 81
       }
     },
     {
       "filename": "turret0",
       "frame": {
-        "x": 566,
-        "y": 454,
-        "w": 34,
-        "h": 52
+        "x": 1540,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 35,
-        "h": 41
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 35,
-        "h": 41
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret1",
       "frame": {
-        "x": 688,
-        "y": 348,
-        "w": 34,
-        "h": 52
+        "x": 1608,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret2",
       "frame": {
-        "x": 644,
-        "y": 604,
-        "w": 34,
-        "h": 52
+        "x": 1676,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret3",
       "frame": {
-        "x": 690,
-        "y": 604,
-        "w": 34,
-        "h": 52
+        "x": 1328,
+        "y": 238,
+        "w": 68,
+        "h": 104
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 104
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 104
       }
     },
     {
       "filename": "turret4",
       "frame": {
-        "x": 6,
-        "y": 695,
-        "w": 34,
-        "h": 52
+        "x": 1744,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret5",
       "frame": {
-        "x": 52,
-        "y": 695,
-        "w": 34,
-        "h": 52
+        "x": 1812,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret6",
       "frame": {
-        "x": 98,
-        "y": 695,
-        "w": 34,
-        "h": 52
+        "x": 1880,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret7",
       "frame": {
-        "x": 144,
-        "y": 695,
-        "w": 34,
-        "h": 52
+        "x": 1948,
+        "y": 156,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret8",
       "frame": {
-        "x": 190,
-        "y": 695,
-        "w": 34,
-        "h": 52
+        "x": 0,
+        "y": 238,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret9",
       "frame": {
-        "x": 236,
-        "y": 683,
-        "w": 34,
-        "h": 52
+        "x": 200,
+        "y": 238,
+        "w": 68,
+        "h": 84
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       }
     },
     {
       "filename": "turret10",
       "frame": {
-        "x": 688,
-        "y": 412,
-        "w": 34,
-        "h": 52
+        "x": 268,
+        "y": 238,
+        "w": 68,
+        "h": 84
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       }
     },
     {
       "filename": "turret11",
       "frame": {
-        "x": 683,
-        "y": 476,
-        "w": 34,
-        "h": 52
+        "x": 336,
+        "y": 238,
+        "w": 68,
+        "h": 84
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       }
     },
     {
       "filename": "turret12",
       "frame": {
-        "x": 282,
-        "y": 682,
-        "w": 34,
-        "h": 51
+        "x": 1260,
+        "y": 238,
+        "w": 68,
+        "h": 102
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 102
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 102
       }
     },
     {
       "filename": "turret13",
       "frame": {
-        "x": 566,
-        "y": 540,
-        "w": 34,
-        "h": 52
+        "x": 68,
+        "y": 238,
+        "w": 68,
+        "h": 82
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 82
       }
     },
     {
       "filename": "turret14",
       "frame": {
-        "x": 612,
-        "y": 487,
-        "w": 34,
-        "h": 52
+        "x": 608,
+        "y": 238,
+        "w": 68,
+        "h": 88
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 88
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 88
       }
     },
     {
       "filename": "turret15",
       "frame": {
-        "x": 598,
-        "y": 604,
-        "w": 34,
-        "h": 52
+        "x": 1396,
+        "y": 238,
+        "w": 68,
+        "h": 105
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 105
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 105
       }
     },
     {
       "filename": "turret16",
       "frame": {
-        "x": 658,
-        "y": 540,
-        "w": 34,
-        "h": 52
+        "x": 1464,
+        "y": 238,
+        "w": 68,
+        "h": 105
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 105
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 105
       }
     },
     {
       "filename": "turret17",
       "frame": {
-        "x": 704,
-        "y": 540,
-        "w": 34,
-        "h": 52
+        "x": 404,
+        "y": 238,
+        "w": 68,
+        "h": 84
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
       },
       "sourceSize": {
-        "w": 34,
-        "h": 50
+        "w": 68,
+        "h": 84
+      }
+    },
+    {
+      "filename": "turret18",
+      "frame": {
+        "x": 472,
+        "y": 238,
+        "w": 68,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 68,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 68,
+        "h": 84
+      }
+    },
+    {
+      "filename": "turret19",
+      "frame": {
+        "x": 540,
+        "y": 238,
+        "w": 68,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 68,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 68,
+        "h": 84
       }
     },
     {
       "filename": "wall0-0",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 76,
+        "y": 0,
+        "w": 216,
+        "h": 16
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 108,
-        "h": 8
+        "w": 216,
+        "h": 16
       },
       "sourceSize": {
-        "w": 108,
-        "h": 8
+        "w": 216,
+        "h": 16
       }
     },
     {
       "filename": "wall1-0",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 1168,
+        "y": 36,
+        "w": 232,
+        "h": 44
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 116,
-        "h": 22
+        "w": 232,
+        "h": 44
       },
       "sourceSize": {
-        "w": 116,
-        "h": 22
+        "w": 232,
+        "h": 44
       }
     },
     {
       "filename": "wall1-1",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 1432,
+        "y": 0,
+        "w": 228,
+        "h": 32
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 114,
-        "h": 16
+        "w": 228,
+        "h": 32
       },
       "sourceSize": {
-        "w": 114,
-        "h": 16
+        "w": 228,
+        "h": 32
       }
     },
     {
       "filename": "wall1-2",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 728,
+        "y": 36,
+        "w": 220,
+        "h": 40
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 110,
-        "h": 20
+        "w": 220,
+        "h": 40
       },
       "sourceSize": {
-        "w": 110,
-        "h": 20
+        "w": 220,
+        "h": 40
       }
     },
     {
       "filename": "wall2-0",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 506,
+        "y": 0,
+        "w": 224,
+        "h": 24
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       },
       "sourceSize": {
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       }
     },
     {
       "filename": "wall2-1",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 730,
+        "y": 0,
+        "w": 224,
+        "h": 24
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       },
       "sourceSize": {
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       }
     },
     {
       "filename": "wall2-2",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 954,
+        "y": 0,
+        "w": 224,
+        "h": 24
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       },
       "sourceSize": {
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       }
     },
     {
       "filename": "wall2-3",
       "frame": {
-        "x": 156,
-        "y": 118,
-        "w": 108,
-        "h": 8
+        "x": 1178,
+        "y": 0,
+        "w": 224,
+        "h": 24
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       },
       "sourceSize": {
-        "w": 112,
-        "h": 12
+        "w": 224,
+        "h": 24
       }
     },
     {
       "filename": "wallDecoration1-0",
       "frame": {
-        "x": 6,
-        "y": 583,
-        "w": 100,
-        "h": 100
+        "x": 400,
+        "y": 1006,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "wallDecoration1-1",
       "frame": {
-        "x": 118,
-        "y": 583,
-        "w": 100,
-        "h": 100
+        "x": 600,
+        "y": 1006,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "wallDecoration1-2",
       "frame": {
-        "x": 230,
-        "y": 569,
-        "w": 100,
-        "h": 69
+        "x": 180,
+        "y": 406,
+        "w": 260,
+        "h": 180
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 130,
-        "h": 90
+        "w": 260,
+        "h": 180
       },
       "sourceSize": {
-        "w": 130,
-        "h": 90
+        "w": 260,
+        "h": 180
       }
     },
     {
       "filename": "wallDecoration1-3",
       "frame": {
-        "x": 6,
-        "y": 6,
-        "w": 138,
-        "h": 124
+        "x": 240,
+        "y": 1246,
+        "w": 276,
+        "h": 248
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 138,
-        "h": 124
+        "w": 276,
+        "h": 248
       },
       "sourceSize": {
-        "w": 138,
-        "h": 124
+        "w": 276,
+        "h": 248
       }
     },
     {
       "filename": "wallDecoration1-4",
       "frame": {
-        "x": 342,
-        "y": 566,
-        "w": 100,
-        "h": 100
+        "x": 800,
+        "y": 1006,
+        "w": 200,
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       },
       "sourceSize": {
-        "w": 100,
-        "h": 100
+        "w": 200,
+        "h": 200
       }
     },
     {
       "filename": "wallDecoration2-0",
       "frame": {
-        "x": 256,
-        "y": 311,
-        "w": 64,
-        "h": 104
+        "x": 1096,
+        "y": 1006,
+        "w": 128,
+        "h": 208
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 64,
-        "h": 104
+        "w": 128,
+        "h": 208
       },
       "sourceSize": {
-        "w": 64,
-        "h": 104
+        "w": 128,
+        "h": 208
       }
     },
     {
       "filename": "wallDecoration2-1",
       "frame": {
-        "x": 332,
-        "y": 311,
-        "w": 48,
-        "h": 102
+        "x": 1000,
+        "y": 1006,
+        "w": 96,
+        "h": 204
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 48,
-        "h": 102
+        "w": 96,
+        "h": 204
       },
       "sourceSize": {
-        "w": 48,
-        "h": 102
+        "w": 96,
+        "h": 204
       }
     },
     {
       "filename": "wallDecoration2-2",
       "frame": {
-        "x": 138,
-        "y": 339,
-        "w": 106,
-        "h": 106
+        "x": 1224,
+        "y": 1006,
+        "w": 212,
+        "h": 212
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 106,
-        "h": 106
+        "w": 212,
+        "h": 212
       },
       "sourceSize": {
-        "w": 106,
-        "h": 106
+        "w": 212,
+        "h": 212
       }
     }
   ]

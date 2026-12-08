@@ -1,7 +1,7 @@
 {
 	"name": "TTC",
 	"author": "kamarov",
-	"version": "2.13.3",
+	"version": "2.13.4",
 	"manifest_version": 3,
 	"description": "TTC - Dive into the retro mayhem once again!",
 	"icons": {
@@ -13,54 +13,87 @@
 			{
 				"id": "1",
 				"enabled": true,
-				"path": "assets/accessories.json"
+				"path": "assets/json/tankIcon.json"
 			},
 			{
 				"id": "2",
 				"enabled": true,
-				"path": "assets/colours.json"
+				"path": "assets/json/tankInfo.json"
 			},
 			{
 				"id": "3",
 				"enabled": true,
-				"path": "assets/game.json"
+				"path": "assets/json/inputs.json"
 			},
 			{
 				"id": "4",
 				"enabled": true,
-				"path": "assets/garage.json"
+				"path": "assets/json/chat.json"
 			},
 			{
 				"id": "5",
 				"enabled": true,
-				"path": "assets/boxes.json"
+				"path": "assets/json/lobby.json"
 			},
 			{
 				"id": "6",
 				"enabled": true,
-				"path": "assets/other.json"
+				"path": "assets/json/garage.json"
 			},
 			{
 				"id": "7",
 				"enabled": true,
-				"path": "assets/inputs.json"
+				"path": "assets/json/game.json"
 			},
 			{
 				"id": "8",
 				"enabled": true,
-				"path": "assets/audio.json"
+				"path": "assets/json/buttons.json"
 			},
 			{
 				"id": "9",
 				"enabled": true,
-				"path": "assets/tankInfo.json"
+				"path": "assets/json/boxes.json"
 			},
 			{
 				"id": "10",
 				"enabled": true,
-				"path": "assets/forum.json"
+				"path": "assets/json/achievements.json"
+			},
+			{
+				"id": "11",
+				"enabled": true,
+				"path": "assets/json/accessories.json"
+			},
+			{
+				"id": "12",
+				"enabled": true,
+				"path": "assets/json/colours.json"
+			},
+			{
+				"id": "13",
+				"enabled": true,
+				"path": "assets/json/virtualShop.json"
+			},
+			{
+				"id": "14",
+				"enabled": true,
+				"path": "assets/json/audio.json"
+			},
+			{
+				"id": "15",
+				"enabled": true,
+				"path": "assets/json/menu.json"
+			},
+			{
+				"id": "16",
+				"enabled": true,
+				"path": "assets/json/forum.json"
 			}
 		]
+	},
+	"background": {
+		"service_worker": "ttc/scripts/clear-legacy-dpr-rules.js"
 	},
 
 	"permissions": [
@@ -72,7 +105,8 @@
 	],
 
 	"host_permissions": [
-		"*://*.tanktrouble.com/",
+		"*://tanktrouble.com/*",
+		"*://*.tanktrouble.com/*",
 		"*://*.raw.githubusercontent.com/"
 	],
 
@@ -80,31 +114,9 @@
 		{
 			"matches": ["*://*.tanktrouble.com/*"],
 			"js": [
-			 "ttc/utils/gameUtils.js",
-			 "ttc/utils/timeUtils.js",
-			 "ttc/scripts/pixi.js",
 			 "ttc/scripts/patches.js",
-			 "ttc/scripts/preload.js",
-			 "ttc/scripts/lab.js",
-			 "ttc/scripts/settingsAdditions.js",
-			 "ttc/scripts/visitsSnippet.js",
-			 "ttc/scripts/FAQSnippet.js",
-			 "ttc/scripts/leaderboardSnippet.js",
-			 "ttc/scripts/modActivitySnippet.js",
-			 "ttc/scripts/tellAFriendSnippet.js",
-			 "ttc/scripts/feedbackSnippet.js",
-			 "ttc/scripts/gameIconLoader.js",
-			 "ttc/scripts/tankIconLoader.js",
-			 "ttc/scripts/tankWardrobe.js",
-			 "ttc/scripts/favouriting.js",
-			 "ttc/scripts/favourites.js",
-			 "ttc/scripts/forumAdditions.js",
-			 "ttc/scripts/additionalPlayerDetails.js",
-			 "ttc/scripts/UIConstants.js",
-			 "ttc/scripts/UITankSprite.js",
-			 "ttc/scripts/UIMineSprite.js",
 			 "ttc/scripts/UIButtonGroup.js",
-			 "ttc/scripts/UIScoreGroup.js"
+			 "ttc/scripts/UIMineSprite.js"
 			],
 			"css": ["ttc/css/style.css"],
 			"run_at": "document_idle",
@@ -112,28 +124,15 @@
 		}
 	],
 
-
-
 	"web_accessible_resources": [{
 		"resources": [
 			"ttc/scripts/*.js",
 			"ttc/utils/*.js",
-			"assets/images/colours/*.png",
+			"assets/images/*/*.png",
+			"assets/images/*/*.json",
 			"assets/audio/*.m4a",
-			"assets/audio/*.mp3",
-			"assets/images/accessories/*.png",
-			"assets/images/boxes/*.png",
-			"assets/images/buttons/*.png",
-			"assets/images/header/*.png",
-			"assets/images/forum/*.png",
-			"assets/images/game/*.png",
-			"assets/images/game/*.json",
-			"assets/images/garage/*.png",
-			"assets/images/tankIcon/*.png",
-			"assets/images/tankInfo/*.png",
-			"assets/images/other/*.png",
-            "assets/images/inputs/*.png"
+			"assets/audio/*.mp3"
 		],
-		"matches": [ "*://*.tanktrouble.com/*" ]
+		"matches": [ "*://tanktrouble.com/*", "*://*.tanktrouble.com/*" ]
 	}]
 }

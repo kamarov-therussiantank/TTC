@@ -1,0 +1,1311 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/Balalaika Blowout.m4a"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/PanzerPolka-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/Balalaika Blowout.m4a"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/PanzerPolkaFiltered-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce03-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce04-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce05-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce06-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce07-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce08-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce09-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce10-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletBounce11-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletPuff.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletPuff00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletPuff.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletPuff01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletPuff.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/BulletPuff02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireBullet.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireBullet00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireBullet.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireBullet01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/crateSpawn.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/CrateSpawn-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/crateLand.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/CrateLand-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/LaserPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/DoubleBarrelPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShotgunPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MissilePickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MinePickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/GatlingGunPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShieldPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponLoad.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/WeaponLoad-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireLaser.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireLaser-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireMine.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireMine-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireMissile.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireMissile-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireBulletBig.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireShotgun-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargetChange.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargetChange-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting03-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting04-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting05-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting06-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting07-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting08-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting09-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/homingMissileTargeting.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/HomingMissileTargeting10-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineActivate.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineActivate-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineDetonate.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineDetonate-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineTrip.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineTrip-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/chargeGatlingGun.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ChargeGatlingGun-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/holdGatlingGun.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/holdGatlingGun-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/dischargeGatlingGun.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/DischargeGatlingGun-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit03-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit04-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit05-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/shrapnelHit.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/ShrapnelHit06-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/tankExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/TankExplosion00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/tankExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/TankExplosion01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/tankExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/TankExplosion02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/emptyBarrel.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/EmptyBarrel01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/emptyBarrel.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/EmptyBarrel02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/emptyBarrel.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/EmptyBarrel03-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/emptyBarrel.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/EmptyBarrel00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/tankLand.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/TankLand-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineExplosion00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineExplosion01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/mineExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/MineExplosion02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fireBulletBig.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FireFragBomb-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fragBombExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombExplosion00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fragBombExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombExplosion01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/fragBombExplosion.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombExplosion02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombBounce00-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce1.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombBounce01-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/bulletBounce0.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombBounce02-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/audio/weaponPickup.mp3"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/audio/FragBombPickup-*.webm",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "media"
+      ]
+    }
+  }
+]

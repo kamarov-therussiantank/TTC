@@ -14,13 +14,6 @@
     transform: translateX(0) scale(1);
   }
 }
-canvas {
-    image-rendering: pixelated;
-    shape-rendering: crispEdges;
-}
-img {
-    shape-rendering: crispEdges;
-}
 img.disabled {
     cursor: pointer;
 }
@@ -114,7 +107,6 @@ text {
     font-size: 13px !important;
     font-weight: bold;
     padding: 2px 0 0px 0 !important;
-    height: 15px;
     background: #d3d3d3;
     margin-bottom: 4px;
 }
@@ -132,12 +124,6 @@ text {
   color: #ffffff;
   font-family: Arial, sans-serif;
 }
-#messagesSnippet {
-  display: none !important;
-}
-#red_infiltration {
-    display: none;
-}
 #teaser-25 {
   background: red !important;
   color: #ffffff !important;
@@ -152,19 +138,10 @@ text {
     font-family: Arial, sans-serif !important;
     font-weight: bold;
 }
-#feedbackSnippet {
-  background: #ffffff !important;
-  color: #666;
-  font-family: Arial, sans-serif;
-  border: 2px solid #000000;
-  border-radius: 5px;
-}
 #wallOfFameSnippet,
 #scrapyardSnippet {
     width: 120px !important;
 }
-#FAQSnippet,
-#tellAFriendSnippet,
 #wallOfFameSnippet,
 #scrapyardSnippet {
   background: #000000 !important;
@@ -173,41 +150,21 @@ text {
   cursor: pointer;
   font-size: 12px;
 }
-#FAQSnippet .header,
-#feedbackSnippet .header,
-#tellAFriendSnippet .header,
 #scrapyardSnippet .header  {
   color: #ffffff;
   background: #000000 !important;
 }
-#FAQSnippet .header  {
-  font-size: 16px !important;
-  margin-bottom: 5px;
-}
-#visitsSnippet #stats1, #stats2 {
-  margin-bottom: 6px;
-  font-size: 12px;
-}	
-#toggleStats {
-   margin-top: 5px;
-}
-#stats1 {
-   margin-top: 10px;
-}
-#stats2 > div, #stats2 > span {
-  display: inline-block;
-  vertical-align: middle;
-}
-#visitsToday, #playersOnline, #tankOwners, #loggedIn {
-  font-size: 12px;
-}
-#visits {
-  font-size: 16px;
-  margin-bottom: 5px;
-}
 .snippet.standard .content,
 #messagesSnippet .content {
   margin: 0;
+}
+#discordSnippet {
+    background: #6b5bff !important;
+    border: 2px solid #6b5bff !important;
+}
+#discordSnippet .header{
+    color: #ffffff !important;
+    background: none !important;
 }
 #tankinfo .content {
     background: #ffffff;
@@ -468,28 +425,28 @@ text {
     margin: 0px -3px;
 }
 #gameTab img {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab1Selected@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab1Selected.png") 2x);
 }
 #gameTab img.deselected {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab1@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab1.png") 2x);
 }
 #shopTab img {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab2Selected@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab2Selected.png") 2x);
 }
 #shopTab img.deselected {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab2@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab2.png") 2x);
 }
 #newsTab img {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab3Selected@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab3Selected.png") 2x);
 }
 #newsTab img.deselected {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab3@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab3.png") 2x);
 }
 #forumTab img {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab4Selected@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab4Selected.png") 2x);
 }
 #forumTab img.deselected {
-  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab4@2x.png") 2x);
+  background-image: image-set(url("https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/tab4.png") 2x);
 }
 .shopItem {
     background: #eee !important;
@@ -498,6 +455,12 @@ text {
 }
 #overlay {
     background-color: #000000b7 !important;
+}
+#overlay .controls .options .option:first-child img.standard,
+#overlay .controls .options .option:first-child img.down,
+#overlay .controls .options .option:first-child img.active,
+#overlay .controls .options .option:first-child img.selected {
+    width: 365px !important;
 }
 #overlay .newGame .premium {
     display: block;
@@ -819,7 +782,7 @@ button:disabled {
     display: none !important;
 }
 .premium.halloween #header {
-    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background1%402x.png) !important;
+    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background1.png) !important;
     background-size: 80px 80px !important
 }
 .premium.halloween #header {
@@ -827,7 +790,7 @@ button:disabled {
     background-size: 80px 80px !important
 }
 .halloween #header {
-    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background1%402x.png) !important;
+    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background1.png) !important;
     background-size: 80px 80px !important
 }
 .halloween #header {
@@ -835,7 +798,7 @@ button:disabled {
     background-size: 80px 80px !important
 }
 .premium.christmas #header {
-    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background2%402x.png) !important;
+    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background2.png) !important;
     background-size: 80px 80px !important
 }
 .premium.christmas #header {
@@ -843,7 +806,7 @@ button:disabled {
     background-size: 80px 80px !important
 }
 .christmas #header {
-    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background2%402x.png) !important;
+    background-image: url(https://raw.githubusercontent.com/kamarov-therussiantank/TTC/main/src/assets/images/header/background2.png) !important;
     background-size: 80px 80px !important
 }
 .christmas #header {

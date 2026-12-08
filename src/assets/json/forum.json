@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/page.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/page*-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 2,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/page.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/page*Active-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 3,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageSelected.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/page*Selected-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 4,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageNewest.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageNewest-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 5,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageOldest.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageOldest-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 6,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageOldestSelected.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageOldestSelected-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 7,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/backActive.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/backActive-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 8,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/backActive.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/back-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 9,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageNewestSelected.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageNewestSelected-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 10,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/ellipsis.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/ellipsis-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 11,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageNewest.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageNewestActive-*.avif",
+          "resourceTypes": ["image"]
+        }
+      },
+      {
+        "id": 12,
+        "priority": 1,
+        "action": {
+          "type": "redirect",
+          "redirect": {
+            "extensionPath": "/assets/images/forum/pageOldest.png"
+          }
+        },
+        "condition": {
+          "urlFilter": "https://tanktrouble.com/build/assets/images/forum/pageOldestActive-*.avif",
+          "resourceTypes": ["image"]
+        }
+      }
+]
