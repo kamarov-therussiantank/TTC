@@ -1,7 +1,7 @@
 {
 	"name": "TTC",
 	"author": "kamarov",
-	"version": "2.13.4",
+	"version": "2.13.5",
 	"manifest_version": 3,
 	"description": "TTC - Dive into the retro mayhem once again!",
 	"icons": {
@@ -89,6 +89,11 @@
 				"id": "16",
 				"enabled": true,
 				"path": "assets/json/forum.json"
+			},
+			{
+				"id": "17",
+				"enabled": true,
+				"path": "assets/json/misc.json"
 			}
 		]
 	},
