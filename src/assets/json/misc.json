@@ -46,5 +46,69 @@
         "image"
       ]
     }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/misc/crateSpawn.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/misc/crateSpawn-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/misc/crateSpawnPerspective.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/misc/crateSpawnPerspective-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/misc/crateSpawnPreview.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/misc/crateSpawnPreview-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/assets/images/misc/attention.png"
+      }
+    },
+    "condition": {
+      "urlFilter": "https://tanktrouble.com/build/assets/images/misc/attention-*.avif",
+      "resourceTypes": [
+        "image"
+      ]
+    }
   }
 ]
